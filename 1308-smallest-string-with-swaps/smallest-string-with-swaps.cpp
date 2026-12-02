@@ -19,7 +19,7 @@ public:
         int n = s.size();
 
         vis.assign(n, 0);
-        adj.resize(n);
+        adj.assign(n, {});
 
         for(auto i : pairs) {
             int a = i[0], b = i[1];
@@ -38,10 +38,13 @@ public:
             }
         }
 
-        map<int, vector<int>> mp;
+        map<int, set<int>> mp;
 
-        for(int i = 0; i < n; i++) {
-            mp[p[i]].push_back(i);
+        for(auto i : pairs) {
+            int a = i[0], b = i[1];
+
+            mp[p[a]].insert(a);
+            mp[p[b]].insert(b);
         }
 
         string ans = s;
