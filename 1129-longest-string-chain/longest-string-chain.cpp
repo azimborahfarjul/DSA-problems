@@ -1,6 +1,6 @@
 class Solution {
 public:
-    bool check(string a, string b){
+    bool check(string &a, string &b){
         int a1 = a.size(), b1 = b.size();
         if(-a1+b1 != 1){
             return false;
