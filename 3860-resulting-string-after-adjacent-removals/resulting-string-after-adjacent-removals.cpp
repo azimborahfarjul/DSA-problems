@@ -7,12 +7,8 @@ public:
                 st.push(i);
             }else{
                 char t = st.top();
-                if((t == 'z' && i == 'a') or (i == 'z' && t == 'a')){
-                    st.pop();
-                    continue; 
-                }
                 int a = abs(t-i);
-                if(a == 1){
+                if(a == 1 or a == 25){
                     st.pop();
                     continue;
                 }
