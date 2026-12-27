@@ -1,12 +1,12 @@
 class TreeAncestor {
 public:
     vector<vector<int>> up; 
-    int LOG; 
+    int LOG = 31; 
     TreeAncestor(int n, vector<int>& parent) {
-        LOG = 1;
-        while((1<<LOG) <= n){
-            LOG++; 
-        }
+        // LOG = 1;
+        // while((1<<LOG) <= n){
+        //     LOG++; 
+        // }
         up.assign(n, vector<int>(LOG, -1)); 
         for(int i = 0; i<n; ++i){
             up[i][0] = parent[i]; 
