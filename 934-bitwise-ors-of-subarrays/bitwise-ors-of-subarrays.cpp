@@ -1,10 +1,10 @@
 class Solution {
 public:
     int subarrayBitwiseORs(vector<int>& arr) {
-        map<int, int> mp, sp;
+        unordered_map<int, int> mp, sp;
         int ans = 0;
         for(auto i : arr){
-            map<int, int> newmap;
+            unordered_map<int, int> newmap;
             newmap[i]++;
             for(auto [x, y] : mp){
                 int newval = x | i;
